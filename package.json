@@ -1,0 +1,15 @@
+{
+  "name": "trygalore",
+  "version": "0.1.0",
+  "description": "Official Galore CLI: connect a key in your browser, list tools and call the Galore API from the command line.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "galore": "bin/galore.mjs", "trygalore": "bin/galore.mjs" },
+  "files": ["bin", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "homepage": "https://trygalore.com/developers/cli",
+  "repository": { "type": "git", "url": "git+https://github.com/mehek-builds/galore-cli.git" },
+  "bugs": { "url": "https://github.com/mehek-builds/galore-cli/issues" },
+  "keywords": ["galore", "cli", "trading", "ai-agents", "mcp", "pre-trade-check", "api"]
+}
